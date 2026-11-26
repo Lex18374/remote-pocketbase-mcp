@@ -1,6 +1,6 @@
 # Use an official Node.js image as a base
 FROM oven/bun:1.4.4-alpine AS bun
-FROM node:20-alpine
+FROM node:24-alpine
 COPY --from=bun /usr/local/bin/bun /usr/local/bin/bun
 
 # Set the working directory in the container
